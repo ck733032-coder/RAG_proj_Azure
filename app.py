@@ -38,7 +38,7 @@ async def lifespan(app: FastAPI):
 
 
 app = FastAPI(
-    title="AI-Powered Investor Intelligence Platform",
+    title="AI-Powered Investor Platform",
     lifespan=lifespan
 )
 
